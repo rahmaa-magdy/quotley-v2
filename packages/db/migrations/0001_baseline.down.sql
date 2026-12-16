@@ -1,0 +1,42 @@
+
+DROP VIEW IF EXISTS v_effective_extracted_field;
+
+DROP TABLE IF EXISTS audit_event;
+DROP TABLE IF EXISTS claim_citation;
+DROP TABLE IF EXISTS output_claim;
+DROP TABLE IF EXISTS output_input;
+DROP TABLE IF EXISTS derived_output;
+DROP TABLE IF EXISTS finding_evidence;
+DROP TABLE IF EXISTS finding;
+DROP TABLE IF EXISTS detection_input;
+DROP TABLE IF EXISTS detection_run;
+DROP TABLE IF EXISTS detection_rule;
+DROP TABLE IF EXISTS extracted_field;
+DROP TABLE IF EXISTS source_anchor;
+DROP TABLE IF EXISTS processing_run;
+DROP TABLE IF EXISTS document_grant;
+DROP TABLE IF EXISTS document_link;
+DROP TABLE IF EXISTS collection_document;
+DROP TABLE IF EXISTS version_control;
+DROP TABLE IF EXISTS document_version;
+DROP TABLE IF EXISTS collection;
+DROP TABLE IF EXISTS document;
+DROP TABLE IF EXISTS type_profile;
+DROP TABLE IF EXISTS document_type;
+DROP TABLE IF EXISTS member_role;
+DROP TABLE IF EXISTS role_permission;
+DROP TABLE IF EXISTS workspace_role;
+DROP TABLE IF EXISTS membership;
+DROP TABLE IF EXISTS user_account;
+DROP TABLE IF EXISTS workspace;
+
+DROP TYPE IF EXISTS collection_document_association_state;
+DROP TYPE IF EXISTS detection_rule_issue_kind;
+DROP TYPE IF EXISTS finding_severity;
+DROP TYPE IF EXISTS derived_output_lifecycle;
+DROP TYPE IF EXISTS output_claim_support_state;
+DROP TYPE IF EXISTS extracted_field_review_state;
+DROP TYPE IF EXISTS finding_review_state;
+DROP TYPE IF EXISTS version_control_approval_state;
+DROP TYPE IF EXISTS document_visibility;
+DROP TYPE IF EXISTS membership_status;

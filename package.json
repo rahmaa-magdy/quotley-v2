@@ -1,0 +1,27 @@
+{
+  "name": "quotely",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @quotely/api",
+    "build": "npm run build -w @quotely/db && npm run build -w @quotely/api",
+    "typecheck": "npm run build -w @quotely/db && npm run typecheck -w @quotely/db && npm run typecheck -w @quotely/api",
+    "test": "npm run build -w @quotely/db && npm run test -w @quotely/db && npm run test -w @quotely/api",
+    "migrate": "npm run migrate --workspace @quotely/db",
+    "seed": "npm run seed --workspace @quotely/db",
+    "smoke": "node tools/smoke/smoke.mjs"
+  },
+  "devDependencies": {
+    "minio": "^8.0.2",
+    "pg": "^8.13.1",
+    "pg-boss": "^10.1.5"
+  }
+}
